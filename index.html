@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jogo: Conhecimento de TI — Drag & Drop</title>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Jogo de Conhecimento de Tecnologias da Informação</h1>
+    <div class="controls">
+      <label for="level">Nível:</label>
+      <select id="level">
+        <option value="easy">Fácil</option>
+        <option value="medium">Médio</option>
+        <option value="hard">Difícil</option>
+      </select>
+      <button id="startBtn" class="btn">Iniciar</button>
+      <button id="resetBtn" class="btn ghost">Reiniciar</button>
+    </div>
+  </header>
+  <main class="container">
+    <section class="left">
+      <div class="scorebox">
+        <div><strong>Pontuação:</strong> <span id="score">100</span></div>
+        <div><strong>Colocados:</strong> <span id="placed">0</span>/<span id="total">0</span></div>
+      </div>
+      <div class="items-area" id="itemsArea" aria-label="Lista de tecnologias">
+      </div>
+    </section>
+    <section class="right">
+      <h2>Categorias</h2>
+      <div class="dropzones">
+        <div class="dropzone" data-category="language" id="zone-language">
+          <h3>Linguagens de Programação</h3>
+          <div class="zone-items"></div>
+        </div>
+        <div class="dropzone" data-category="framework" id="zone-framework">
+          <h3>Frameworks / Bibliotecas</h3>
+          <div class="zone-items"></div>
+        </div>
+        <div class="dropzone" data-category="relational" id="zone-relational">
+          <h3>Banco de Dados Relacional</h3>
+          <div class="zone-items"></div>
+        </div>
+        <div class="dropzone" data-category="nosql" id="zone-nosql">
+          <h3>Banco de Dados Não Relacional</h3>
+          <div class="zone-items"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <small>Feedback: acertos exibem cor verde na zona e som; erros exibem vermelho e -5 pontos.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
